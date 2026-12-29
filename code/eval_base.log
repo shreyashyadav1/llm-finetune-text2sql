@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 5316.02it/s]
+[base] 8/301  exec_acc so far 0.375  1.69s/ex
+[base] 16/301  exec_acc so far 0.500  1.74s/ex
+[base] 24/301  exec_acc so far 0.625  1.55s/ex
+[base] 32/301  exec_acc so far 0.594  1.42s/ex
+[base] 40/301  exec_acc so far 0.525  1.46s/ex
+[base] 48/301  exec_acc so far 0.521  1.44s/ex
+[base] 56/301  exec_acc so far 0.536  1.42s/ex
+[base] 64/301  exec_acc so far 0.516  1.41s/ex
+[base] 72/301  exec_acc so far 0.514  1.38s/ex
+[base] 80/301  exec_acc so far 0.537  1.36s/ex
+[base] 88/301  exec_acc so far 0.523  1.37s/ex
+[base] 96/301  exec_acc so far 0.531  1.35s/ex
+[base] 104/301  exec_acc so far 0.519  1.33s/ex
+[base] 112/301  exec_acc so far 0.527  1.34s/ex
+[base] 120/301  exec_acc so far 0.508  1.32s/ex
+[base] 128/301  exec_acc so far 0.516  1.31s/ex
+[base] 136/301  exec_acc so far 0.507  1.29s/ex
+[base] 144/301  exec_acc so far 0.514  1.27s/ex
+[base] 152/301  exec_acc so far 0.520  1.28s/ex
+[base] 160/301  exec_acc so far 0.519  1.28s/ex
+[base] 168/301  exec_acc so far 0.530  1.27s/ex
+[base] 176/301  exec_acc so far 0.523  1.28s/ex
+[base] 184/301  exec_acc so far 0.522  1.28s/ex
+[base] 192/301  exec_acc so far 0.516  1.27s/ex
+[base] 200/301  exec_acc so far 0.510  1.28s/ex
+[base] 208/301  exec_acc so far 0.505  1.28s/ex
+[base] 216/301  exec_acc so far 0.500  1.27s/ex
+[base] 224/301  exec_acc so far 0.513  1.26s/ex
+[base] 232/301  exec_acc so far 0.509  1.27s/ex
+[base] 240/301  exec_acc so far 0.517  1.27s/ex
+[base] 248/301  exec_acc so far 0.524  1.27s/ex
+[base] 256/301  exec_acc so far 0.523  1.27s/ex
+[base] 264/301  exec_acc so far 0.530  1.26s/ex
+[base] 272/301  exec_acc so far 0.537  1.26s/ex
+[base] 280/301  exec_acc so far 0.543  1.26s/ex
+[base] 288/301  exec_acc so far 0.549  1.26s/ex
+[base] 296/301  exec_acc so far 0.541  1.26s/ex
+[base] 301/301  exec_acc so far 0.535  1.28s/ex
+{'valid': 0.8571, 'exec_match': 0.5349, 'exact_match': 0.2027, 'rougeL_expl': 0.2244, 'has_explanation': 0.5316}

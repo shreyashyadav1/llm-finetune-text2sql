@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 5547.87it/s]
+[finetuned] 8/301  exec_acc so far 0.375  1.09s/ex
+[finetuned] 16/301  exec_acc so far 0.562  0.91s/ex
+[finetuned] 24/301  exec_acc so far 0.625  0.81s/ex
+[finetuned] 32/301  exec_acc so far 0.625  0.78s/ex
+[finetuned] 40/301  exec_acc so far 0.600  0.77s/ex
+[finetuned] 48/301  exec_acc so far 0.625  0.76s/ex
+[finetuned] 56/301  exec_acc so far 0.661  0.74s/ex
+[finetuned] 64/301  exec_acc so far 0.656  0.76s/ex
+[finetuned] 72/301  exec_acc so far 0.667  0.77s/ex
+[finetuned] 80/301  exec_acc so far 0.700  0.83s/ex
+[finetuned] 88/301  exec_acc so far 0.693  0.83s/ex
+[finetuned] 96/301  exec_acc so far 0.698  0.81s/ex
+[finetuned] 104/301  exec_acc so far 0.683  0.81s/ex
+[finetuned] 112/301  exec_acc so far 0.679  0.82s/ex
+[finetuned] 120/301  exec_acc so far 0.658  0.81s/ex
+[finetuned] 128/301  exec_acc so far 0.648  0.81s/ex
+[finetuned] 136/301  exec_acc so far 0.647  0.81s/ex
+[finetuned] 144/301  exec_acc so far 0.639  0.82s/ex
+[finetuned] 152/301  exec_acc so far 0.638  0.81s/ex
+[finetuned] 160/301  exec_acc so far 0.631  0.80s/ex
+[finetuned] 168/301  exec_acc so far 0.637  0.79s/ex
+[finetuned] 176/301  exec_acc so far 0.625  0.79s/ex
+[finetuned] 184/301  exec_acc so far 0.620  0.78s/ex
+[finetuned] 192/301  exec_acc so far 0.620  0.78s/ex
+[finetuned] 200/301  exec_acc so far 0.625  0.79s/ex
+[finetuned] 208/301  exec_acc so far 0.615  0.78s/ex
+[finetuned] 216/301  exec_acc so far 0.616  0.78s/ex
+[finetuned] 224/301  exec_acc so far 0.625  0.77s/ex
+[finetuned] 232/301  exec_acc so far 0.621  0.78s/ex
+[finetuned] 240/301  exec_acc so far 0.625  0.77s/ex
+[finetuned] 248/301  exec_acc so far 0.633  0.77s/ex
+[finetuned] 256/301  exec_acc so far 0.637  0.76s/ex
+[finetuned] 264/301  exec_acc so far 0.644  0.75s/ex
+[finetuned] 272/301  exec_acc so far 0.640  0.76s/ex
+[finetuned] 280/301  exec_acc so far 0.643  0.76s/ex
+[finetuned] 288/301  exec_acc so far 0.649  0.76s/ex
+[finetuned] 296/301  exec_acc so far 0.639  0.76s/ex
+[finetuned] 301/301  exec_acc so far 0.631  0.76s/ex
+{'valid': 0.897, 'exec_match': 0.6312, 'exact_match': 0.3189, 'rougeL_expl': 0.5395, 'has_explanation': 1.0}
